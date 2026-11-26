@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Karthik Raja is a web developer in Chennai who builds simple, fast websites for small businesses.">
+  <title>Karthik Raja | Web Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. NAVIGATION BAR -->
+  <header class="navbar">
+    <a href="#about" class="logo">Karthik Raja</a>
+    <button id="menu-btn" class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav id="nav-links" class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. ABOUT ME -->
+    <section id="about" class="about">
+      <p class="intro">Hello, I'm</p>
+      <h1>Karthik Raja</h1>
+      <p class="role">I build simple, fast websites for small businesses.</p>
+      <p>I'm a web developer based in Chennai. I like clean layouts, readable code
+         and pages that work well on any phone. When I'm not coding, I'm usually
+         sketching ideas or learning something new.</p>
+      <a href="#contact" class="btn">Contact me</a>
+    </section>
+
+    <!-- 3. SKILLS -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li><span>HTML</span><div class="bar" role="img" aria-label="HTML, 90 percent"><div class="w90"></div></div></li>
+        <li><span>CSS</span><div class="bar" role="img" aria-label="CSS, 85 percent"><div class="w85"></div></div></li>
+        <li><span>JavaScript</span><div class="bar" role="img" aria-label="JavaScript, 70 percent"><div class="w70"></div></div></li>
+        <li><span>Git and GitHub</span><div class="bar" role="img" aria-label="Git and GitHub, 65 percent"><div class="w65"></div></div></li>
+      </ul>
+    </section>
+
+    <!-- 4. PROJECTS -->
+    <!-- TODO: replace each href="#" with the real GitHub or live-demo URL. -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article>
+          <h3>Weather Checker</h3>
+          <p>Shows the current weather for any city using a public weather API.</p>
+          <p class="tags">HTML, CSS, JavaScript</p>
+          <a href="#" target="_blank" rel="noopener noreferrer">View project</a>
+        </article>
+        <article>
+          <h3>Task List</h3>
+          <p>A to-do app that saves your tasks in the browser so they stay after refresh.</p>
+          <p class="tags">JavaScript, localStorage</p>
+          <a href="#" target="_blank" rel="noopener noreferrer">View project</a>
+        </article>
+        <article>
+          <h3>Bakery Website</h3>
+          <p>A responsive website for a local bakery with a menu and an order form.</p>
+          <p class="tags">HTML, CSS</p>
+          <a href="#" target="_blank" rel="noopener noreferrer">View project</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" autocomplete="name" maxlength="100" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" maxlength="150" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" maxlength="2000" required></textarea>
+
+        <!-- Honeypot: hidden from people, bots tend to fill it in -->
+        <div class="hp" aria-hidden="true">
+          <label for="website">Leave this field empty</label>
+          <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+
+        <button type="submit" class="btn">Send message</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Karthik Raja</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
